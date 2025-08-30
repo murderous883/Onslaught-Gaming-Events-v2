@@ -1,0 +1,1336 @@
+{
+    "general": {
+        "License": "1024800237900017734",
+        "dropEventWebhook": "https://discord.com/api/webhooks/1410023043996057762/6pkgmhpCjjv5dMqGLYe9Z_lMoooxPGMMLlU1Isj8gZ_3Zzg5yVjBsjvmRdrQoy7FUcbz",
+        "dinoEventWebhook": "https://discord.com/api/webhooks/1410023043996057762/6pkgmhpCjjv5dMqGLYe9Z_lMoooxPGMMLlU1Isj8gZ_3Zzg5yVjBsjvmRdrQoy7FUcbz",
+        "bossEventWebhook": "https://discord.com/api/webhooks/1410023043996057762/6pkgmhpCjjv5dMqGLYe9Z_lMoooxPGMMLlU1Isj8gZ_3Zzg5yVjBsjvmRdrQoy7FUcbz",
+        "baseEventWebhook": "https://discord.com/api/webhooks/1410023043996057762/6pkgmhpCjjv5dMqGLYe9Z_lMoooxPGMMLlU1Isj8gZ_3Zzg5yVjBsjvmRdrQoy7FUcbz",
+        "captureTeleportWebhook": "https://discord.com/api/webhooks/1410023043996057762/6pkgmhpCjjv5dMqGLYe9Z_lMoooxPGMMLlU1Isj8gZ_3Zzg5yVjBsjvmRdrQoy7FUcbz",
+        "TPEventLeaderboardNotificationSettings": {
+            "discordDescription": "Displays the TPs points by tribe name:\n{0}\n{1}\n{2}\n{3}\n{4}\n{5}\n{6}\n{7}\n{8}\n{9}\n{10}\n{11}\n{12}\n{13}\n{14}\n{15}\n{16}\n{17}\n{18}\n{19}\ntp can be found at **(90x90),(50x50),(30x30)**",
+            "smallImg": "https://powerfromhell.com/site/images/pfh/site/onslaught-mainlogo_optimized.png",
+            "largeImg": "https://i.ibb.co/TM1HZYwz/2025-07-04-180635954.png"
+        },
+        "groups": {
+            "ItemGroup1": [
+                {
+                    "item": "Blueprint'/Game/PrimalEarth/CoreBlueprints/Weapons/PrimalItem_WeaponSword.PrimalItem_WeaponSword'",
+                    "quantity": 1,
+                    "quality": 3
+                },
+                {
+                    "item": "Blueprint'/Game/PrimalEarth/CoreBlueprints/Items/Armor/Metal/PrimalItemArmor_MetalHelmet.PrimalItemArmor_MetalHelmet'",
+                    "quantity": 1,
+                    "quality": 3
+                },
+                {
+                    "resource": "Blueprint'/Game/PrimalEarth/CoreBlueprints/Items/Armor/Metal/PrimalItemArmor_MetalBoots.PrimalItemArmor_MetalBoots'",
+                    "quantity": 1,
+                    "quality": 3
+                },
+                {
+                    "resource": "Blueprint'/Game/PrimalEarth/CoreBlueprints/Items/Armor/Metal/PrimalItemArmor_MetalGloves.PrimalItemArmor_MetalGloves'",
+                    "quantity": 1,
+                    "quality": 3
+                },
+                {
+                    "item": "Blueprint'/Game/PrimalEarth/CoreBlueprints/Items/Armor/Metal/PrimalItemArmor_MetalShirt.PrimalItemArmor_MetalShirt'",
+                    "quantity": 1,
+                    "quality": 3
+                },
+                {
+                    "item": "Blueprint'/Game/PrimalEarth/CoreBlueprints/Items/Armor/Metal/PrimalItemArmor_MetalPants.PrimalItemArmor_MetalPants'",
+                    "quantity": 1,
+                    "quality": 3
+                },
+                {
+                    "resource": "Blueprint'/Game/ScorchedEarth/WeaponChainsaw/PrimalItem_ChainSaw.PrimalItem_ChainSaw'",
+                    "quantity": 1,
+                    "quality": 3
+                },
+                {
+                    "resource": "Blueprint'/Game/PrimalEarth/CoreBlueprints/Weapons/PrimalItem_WeaponRifle.PrimalItem_WeaponRifle'",
+                    "quantity": 1,
+                    "quality": 3
+                },
+                {
+                    "item": "Blueprint'/Game/PrimalEarth/CoreBlueprints/Weapons/PrimalItem_WeaponCompoundBow.PrimalItem_WeaponCompoundBow'",
+                    "quantity": 1,
+                    "quality": 3
+                },
+                {
+                    "item": "Blueprint'/Game/PrimalEarth/CoreBlueprints/Weapons/PrimalItem_WeaponCrossbow.PrimalItem_WeaponCrossbow'",
+                    "quantity": 1,
+                    "quality": 3
+                },
+                {
+                    "resource": "Blueprint'/Game/PrimalEarth/CoreBlueprints/Weapons/PrimalItem_WeaponMachinedSniper.PrimalItem_WeaponMachinedSniper'",
+                    "quantity": 1,
+                    "quality": 3
+                },
+                {
+                    "resource": "Blueprint'/Game/ScorchedEarth/WeaponFlamethrower/PrimalItem_WeapFlamethrower.PrimalItem_WeapFlamethrower'",
+                    "quantity": 1,
+                    "quality": 3
+                },
+                {
+                    "resource": "Blueprint'/Game/PrimalEarth/CoreBlueprints/Weapons/PrimalItem_WeaponHarpoon.PrimalItem_WeaponHarpoon'",
+                    "quantity": 1,
+                    "quality": 3
+                },
+                {
+                    "resource": "Blueprint'/Game/PrimalEarth/CoreBlueprints/Weapons/PrimalItem_WeaponOneShotRifle.PrimalItem_WeaponOneShotRifle'",
+                    "quantity": 1,
+                    "quality": 3
+                },
+                {
+                    "item": "Blueprint'/Game/PrimalEarth/CoreBlueprints/Weapons/PrimalItem_WeaponMachinedShotgun.PrimalItem_WeaponMachinedShotgun'",
+                    "quantity": 1,
+                    "quality": 3
+                },
+                {
+                    "item": "Blueprint'/Game/PrimalEarth/CoreBlueprints/Weapons/PrimalItem_WeaponStoneClub.PrimalItem_WeaponStoneClub'",
+                    "quantity": 1,
+                    "quality": 3
+                },
+                {
+                    "resource": "Blueprint'/Game/PrimalEarth/CoreBlueprints/Weapons/PrimalItem_WeaponMetalHatchet.PrimalItem_WeaponMetalHatchet'",
+                    "quantity": 1,
+                    "quality": 3
+                },
+                {
+                    "resource": "Blueprint'/Game/PrimalEarth/CoreBlueprints/Weapons/PrimalItem_WeaponMetalPick.PrimalItem_WeaponMetalPick'",
+                    "quantity": 1,
+                    "quality": 3
+                },
+                {
+                    "resource": "Blueprint'/Game/Aberration/Dinos/Basilisk/PrimalItemArmor_BasiliskSaddle.PrimalItemArmor_BasiliskSaddle'",
+                    "quantity": 1,
+                    "quality": 3
+                },
+                {
+                    "resource": "Blueprint'/Game/PrimalEarth/CoreBlueprints/Items/Armor/Saddles/PrimalItemArmor_BasiloSaddle.PrimalItemArmor_BasiloSaddle'",
+                    "quantity": 1,
+                    "quality": 3
+                },
+                {
+                    "item": "Blueprint'/Game/PrimalEarth/CoreBlueprints/Items/Armor/Saddles/PrimalItemArmor_TurtleSaddle.PrimalItemArmor_TurtleSaddle'",
+                    "quantity": 1,
+                    "quality": 3
+                },
+                {
+                    "item": "Blueprint'/Game/PrimalEarth/CoreBlueprints/Items/Armor/Saddles/PrimalItemArmor_CarchaSaddle.PrimalItemArmor_CarchaSaddle'",
+                    "quantity": 1,
+                    "quality": 3
+                },
+                {
+                    "resource": "Blueprint'/Game/PrimalEarth/CoreBlueprints/Items/Armor/Saddles/PrimalItemArmor_DaeodonSaddle.PrimalItemArmor_DaeodonSaddle'",
+                    "quantity": 1,
+                    "quality": 3
+                },
+                {
+                    "resource": "Blueprint'/Game/Valguero/Dinos/Deinonychus/PrimalItemArmor_DeinonychusSaddle.PrimalItemArmor_DeinonychusSaddle'",
+                    "quantity": 1,
+                    "quality": 3
+                },
+                {
+                    "resource": "Blueprint'/Game/PrimalEarth/CoreBlueprints/Items/Armor/Saddles/PrimalItemArmor_GigantSaddle.PrimalItemArmor_GigantSaddle'",
+                    "quantity": 1,
+                    "quality": 3
+                },
+                {
+                    "resource": "Blueprint'/Game/PrimalEarth/CoreBlueprints/Items/Armor/Saddles/PrimalItemArmor_MegalodonSaddle.PrimalItemArmor_MegalodonSaddle'",
+                    "quantity": 1,
+                    "quality": 3
+                },
+                {
+                    "item": "Blueprint'/Game/PrimalEarth/CoreBlueprints/Items/Armor/Saddles/PrimalItemArmor_MegatheriumSaddle.PrimalItemArmor_MegatheriumSaddle'",
+                    "quantity": 1,
+                    "quality": 3
+                },
+                {
+                    "item": "Blueprint'/Game/PrimalEarth/CoreBlueprints/Items/Armor/Saddles/PrimalItemArmor_ParacerSaddle_Platform.PrimalItemArmor_ParacerSaddle_Platform'",
+                    "quantity": 1,
+                    "quality": 3
+                },
+                {
+                    "resource": "Blueprint'/Game/PrimalEarth/CoreBlueprints/Items/Armor/Saddles/PrimalItemArmor_RexSaddle.PrimalItemArmor_RexSaddle'",
+                    "quantity": 1,
+                    "quality": 3
+                },
+                {
+                    "resource": "Blueprint'/Game/PrimalEarth/CoreBlueprints/Weapons/PrimalItem_WeaponMetalPick.PrimalItem_WeaponMetalPick'",
+                    "quantity": 1,
+                    "quality": 3
+                },
+                {
+                    "resource": "Blueprint'/Game/PrimalEarth/CoreBlueprints/Items/Armor/Saddles/PrimalItemArmor_GigantSaddle.PrimalItemArmor_GigantSaddle'",
+                    "quantity": 1,
+                    "quality": 3
+                },
+                {
+                    "resource": "Blueprint'/Game/PrimalEarth/CoreBlueprints/Items/Armor/Saddles/PrimalItemArmor_MegalodonSaddle.PrimalItemArmor_MegalodonSaddle'",
+                    "quantity": 1,
+                    "quality": 3
+                },
+                {
+                    "item": "Blueprint'/Game/PrimalEarth/CoreBlueprints/Items/Armor/Saddles/PrimalItemArmor_MegatheriumSaddle.PrimalItemArmor_MegatheriumSaddle'",
+                    "quantity": 1,
+                    "quality": 3
+                },
+                {
+                    "item": "Blueprint'/Game/PrimalEarth/CoreBlueprints/Items/Armor/Saddles/PrimalItemArmor_ParacerSaddle_Platform.PrimalItemArmor_ParacerSaddle_Platform'",
+                    "quantity": 1,
+                    "quality": 3
+                },
+                {
+                    "resource": "Blueprint'/Game/PrimalEarth/CoreBlueprints/Items/Armor/Saddles/PrimalItemArmor_RhynioSaddle.PrimalItemArmor_RhynioSaddle'",
+                    "quantity": 1,
+                    "quality": 3
+                },
+                {
+                    "resource": "Blueprint'/Game/ScorchedEarth/Dinos/RockGolem/PrimalItemArmor_RockGolemSaddle.PrimalItemArmor_RockGolemSaddle'",
+                    "quantity": 1,
+                    "quality": 3
+                },
+                {
+                    "resource": "Blueprint'/Game/Extinction/CoreBlueprints/Items/Saddle/PrimalItemArmor_OwlSaddle.PrimalItemArmor_OwlSaddle'",
+                    "quantity": 1,
+                    "quality": 3
+                },
+                {
+                    "resource": "Blueprint'/Game/PrimalEarth/CoreBlueprints/Items/Armor/Saddles/PrimalItemArmor_StegoSaddle.PrimalItemArmor_StegoSaddle'",
+                    "quantity": 1,
+                    "quality": 3
+                },
+                {
+                    "item": "Blueprint'/Game/PrimalEarth/CoreBlueprints/Items/Armor/Saddles/PrimalItemArmor_TherizinosaurusSaddle.PrimalItemArmor_TherizinosaurusSaddle'",
+                    "quantity": 1,
+                    "quality": 3
+                },
+                {
+                    "item": "Blueprint'/Game/PrimalEarth/CoreBlueprints/Items/Armor/Saddles/PrimalItemArmor_ThylacoSaddle.PrimalItemArmor_ThylacoSaddle'",
+                    "quantity": 1,
+                    "quality": 3
+                },
+                {
+                    "resource": "Blueprint'/Game/PrimalEarth/CoreBlueprints/Items/Armor/Saddles/PrimalItemArmor_RexSaddle.PrimalItemArmor_RexSaddle'",
+                    "quantity": 1,
+                    "quality": 3
+                },
+                {
+                    "resource": "Blueprint'/Game/PrimalEarth/CoreBlueprints/Items/Armor/Saddles/PrimalItemArmor_TrikeSaddle.PrimalItemArmor_TrikeSaddle'",
+                    "quantity": 1,
+                    "quality": 3
+                },
+                {
+                    "resource": "Blueprint'/Game/PrimalEarth/CoreBlueprints/Items/Armor/Saddles/PrimalItemArmor_TusoSaddle.PrimalItemArmor_TusoSaddle'",
+                    "quantity": 1,
+                    "quality": 3
+                },
+                {
+                    "item": "Blueprint'/Game/Extinction/CoreBlueprints/Items/Saddle/PrimalItemArmor_SpindlesSaddle.PrimalItemArmor_SpindlesSaddle'",
+                    "quantity": 1,
+                    "quality": 3
+                },
+                {
+                    "item": "Blueprint'/Game/PrimalEarth/CoreBlueprints/Items/Armor/Saddles/PrimalItemArmor_YutySaddle.PrimalItemArmor_YutySaddle'",
+                    "quantity": 1,
+                    "quality": 3
+                },
+                {
+                    "resource": "Blueprint'/Game/PrimalEarth/CoreBlueprints/Resources/PrimalItemResource_BlackPearl.PrimalItemResource_BlackPearl'",
+                    "quantity": 500
+                },
+                {
+                    "resource": "Blueprint'/Game/PrimalEarth/CoreBlueprints/Resources/PrimalItemResource_ChitinPaste.PrimalItemResource_ChitinPaste'",
+                    "quantity": 2000
+                },
+                {
+                    "resource": "Blueprint'/Game/PrimalEarth/CoreBlueprints/Resources/PrimalItemResource_Electronics.PrimalItemResource_Electronics'",
+                    "quantity": 2000
+                },
+                {
+                    "item": "Blueprint'/Game/PrimalEarth/CoreBlueprints/Resources/PrimalItemResource_Element.PrimalItemResource_Element'",
+                    "quantity": 500
+                },
+                {
+                    "item": "Blueprint'/Game/PrimalEarth/CoreBlueprints/Resources/PrimalItemResource_ElementShard.PrimalItemResource_ElementShard'",
+                    "quantity": 5000
+                },
+                {
+                    "resource": "Blueprint'/Game/PrimalEarth/CoreBlueprints/Resources/PrimalItemResource_Polymer.PrimalItemResource_Polymer'",
+                    "quantity": 2500
+                },
+                {
+                    "resource": "Blueprint'/Game/PrimalEarth/CoreBlueprints/Resources/PrimalItemResource_Silicon.PrimalItemResource_Silicon'",
+                    "quantity": 5000
+                }
+            ],
+            "itemGroup2": [
+                {
+                    "item": "Blueprint'/Game/PrimalEarth/CoreBlueprints/Weapons/PrimalItem_WeaponSword.PrimalItem_WeaponSword'",
+                    "quantity": 1,
+                    "quality": 10
+                },
+                {
+                    "item": "Blueprint'/Game/PrimalEarth/CoreBlueprints/Items/Armor/Metal/PrimalItemArmor_MetalHelmet.PrimalItemArmor_MetalHelmet'",
+                    "quantity": 1,
+                    "quality": 10
+                },
+                {
+                    "resource": "Blueprint'/Game/PrimalEarth/CoreBlueprints/Items/Armor/Metal/PrimalItemArmor_MetalBoots.PrimalItemArmor_MetalBoots'",
+                    "quantity": 1,
+                    "quality": 10
+                },
+                {
+                    "resource": "Blueprint'/Game/PrimalEarth/CoreBlueprints/Items/Armor/Metal/PrimalItemArmor_MetalGloves.PrimalItemArmor_MetalGloves'",
+                    "quantity": 1,
+                    "quality": 10
+                },
+                {
+                    "item": "Blueprint'/Game/PrimalEarth/CoreBlueprints/Items/Armor/Metal/PrimalItemArmor_MetalShirt.PrimalItemArmor_MetalShirt'",
+                    "quantity": 1,
+                    "quality": 10
+                },
+                {
+                    "item": "Blueprint'/Game/PrimalEarth/CoreBlueprints/Items/Armor/Metal/PrimalItemArmor_MetalPants.PrimalItemArmor_MetalPants'",
+                    "quantity": 1,
+                    "quality": 10
+                },
+                {
+                    "resource": "Blueprint'/Game/ScorchedEarth/WeaponChainsaw/PrimalItem_ChainSaw.PrimalItem_ChainSaw'",
+                    "quantity": 1,
+                    "quality": 10
+                },
+                {
+                    "resource": "Blueprint'/Game/PrimalEarth/CoreBlueprints/Weapons/PrimalItem_WeaponRifle.PrimalItem_WeaponRifle'",
+                    "quantity": 1,
+                    "quality": 10
+                },
+                {
+                    "item": "Blueprint'/Game/PrimalEarth/CoreBlueprints/Weapons/PrimalItem_WeaponCompoundBow.PrimalItem_WeaponCompoundBow'",
+                    "quantity": 1,
+                    "quality": 10
+                },
+                {
+                    "item": "Blueprint'/Game/PrimalEarth/CoreBlueprints/Weapons/PrimalItem_WeaponCrossbow.PrimalItem_WeaponCrossbow'",
+                    "quantity": 1,
+                    "quality": 10
+                },
+                {
+                    "resource": "Blueprint'/Game/PrimalEarth/CoreBlueprints/Weapons/PrimalItem_WeaponMachinedSniper.PrimalItem_WeaponMachinedSniper'",
+                    "quantity": 1,
+                    "quality": 10
+                },
+                {
+                    "resource": "Blueprint'/Game/ScorchedEarth/WeaponFlamethrower/PrimalItem_WeapFlamethrower.PrimalItem_WeapFlamethrower'",
+                    "quantity": 1,
+                    "quality": 10
+                },
+                {
+                    "resource": "Blueprint'/Game/PrimalEarth/CoreBlueprints/Weapons/PrimalItem_WeaponHarpoon.PrimalItem_WeaponHarpoon'",
+                    "quantity": 1,
+                    "quality": 10
+                },
+                {
+                    "resource": "Blueprint'/Game/PrimalEarth/CoreBlueprints/Weapons/PrimalItem_WeaponOneShotRifle.PrimalItem_WeaponOneShotRifle'",
+                    "quantity": 1,
+                    "quality": 10
+                },
+                {
+                    "item": "Blueprint'/Game/PrimalEarth/CoreBlueprints/Weapons/PrimalItem_WeaponMachinedShotgun.PrimalItem_WeaponMachinedShotgun'",
+                    "quantity": 1,
+                    "quality": 3
+                },
+                {
+                    "item": "Blueprint'/Game/PrimalEarth/CoreBlueprints/Weapons/PrimalItem_WeaponStoneClub.PrimalItem_WeaponStoneClub'",
+                    "quantity": 1,
+                    "quality": 3
+                },
+                {
+                    "resource": "Blueprint'/Game/PrimalEarth/CoreBlueprints/Weapons/PrimalItem_WeaponMetalHatchet.PrimalItem_WeaponMetalHatchet'",
+                    "quantity": 1,
+                    "quality": 10
+                },
+                {
+                    "resource": "Blueprint'/Game/PrimalEarth/CoreBlueprints/Weapons/PrimalItem_WeaponMetalPick.PrimalItem_WeaponMetalPick'",
+                    "quantity": 1,
+                    "quality": 10
+                },
+                {
+                    "resource": "Blueprint'/Game/Aberration/Dinos/Basilisk/PrimalItemArmor_BasiliskSaddle.PrimalItemArmor_BasiliskSaddle'",
+                    "quantity": 1,
+                    "quality": 3
+                },
+                {
+                    "resource": "Blueprint'/Game/PrimalEarth/CoreBlueprints/Items/Armor/Saddles/PrimalItemArmor_BasiloSaddle.PrimalItemArmor_BasiloSaddle'",
+                    "quantity": 1,
+                    "quality": 10
+                },
+                {
+                    "item": "Blueprint'/Game/PrimalEarth/CoreBlueprints/Items/Armor/Saddles/PrimalItemArmor_TurtleSaddle.PrimalItemArmor_TurtleSaddle'",
+                    "quantity": 1,
+                    "quality": 10
+                },
+                {
+                    "item": "Blueprint'/Game/PrimalEarth/CoreBlueprints/Items/Armor/Saddles/PrimalItemArmor_CarchaSaddle.PrimalItemArmor_CarchaSaddle'",
+                    "quantity": 1,
+                    "quality": 10
+                },
+                {
+                    "resource": "Blueprint'/Game/PrimalEarth/CoreBlueprints/Items/Armor/Saddles/PrimalItemArmor_DaeodonSaddle.PrimalItemArmor_DaeodonSaddle'",
+                    "quantity": 1,
+                    "quality": 10
+                },
+                {
+                    "resource": "Blueprint'/Game/Valguero/Dinos/Deinonychus/PrimalItemArmor_DeinonychusSaddle.PrimalItemArmor_DeinonychusSaddle'",
+                    "quantity": 1,
+                    "quality": 10
+                },
+                {
+                    "resource": "Blueprint'/Game/PrimalEarth/CoreBlueprints/Items/Armor/Saddles/PrimalItemArmor_GigantSaddle.PrimalItemArmor_GigantSaddle'",
+                    "quantity": 1,
+                    "quality": 10
+                },
+                {
+                    "resource": "Blueprint'/Game/PrimalEarth/CoreBlueprints/Items/Armor/Saddles/PrimalItemArmor_MegalodonSaddle.PrimalItemArmor_MegalodonSaddle'",
+                    "quantity": 1,
+                    "quality": 10
+                },
+                {
+                    "item": "Blueprint'/Game/PrimalEarth/CoreBlueprints/Items/Armor/Saddles/PrimalItemArmor_MegatheriumSaddle.PrimalItemArmor_MegatheriumSaddle'",
+                    "quantity": 1,
+                    "quality": 10
+                },
+                {
+                    "item": "Blueprint'/Game/PrimalEarth/CoreBlueprints/Items/Armor/Saddles/PrimalItemArmor_ParacerSaddle_Platform.PrimalItemArmor_ParacerSaddle_Platform'",
+                    "quantity": 1,
+                    "quality": 10
+                },
+                {
+                    "resource": "Blueprint'/Game/PrimalEarth/CoreBlueprints/Items/Armor/Saddles/PrimalItemArmor_RexSaddle.PrimalItemArmor_RexSaddle'",
+                    "quantity": 1,
+                    "quality": 10
+                },
+                {
+                    "resource": "Blueprint'/Game/PrimalEarth/CoreBlueprints/Weapons/PrimalItem_WeaponMetalPick.PrimalItem_WeaponMetalPick'",
+                    "quantity": 1,
+                    "quality": 10
+                },
+                {
+                    "resource": "Blueprint'/Game/PrimalEarth/CoreBlueprints/Items/Armor/Saddles/PrimalItemArmor_GigantSaddle.PrimalItemArmor_GigantSaddle'",
+                    "quantity": 1,
+                    "quality": 10
+                },
+                {
+                    "resource": "Blueprint'/Game/PrimalEarth/CoreBlueprints/Items/Armor/Saddles/PrimalItemArmor_MegalodonSaddle.PrimalItemArmor_MegalodonSaddle'",
+                    "quantity": 1,
+                    "quality": 10
+                },
+                {
+                    "item": "Blueprint'/Game/PrimalEarth/CoreBlueprints/Items/Armor/Saddles/PrimalItemArmor_MegatheriumSaddle.PrimalItemArmor_MegatheriumSaddle'",
+                    "quantity": 1,
+                    "quality": 10
+                },
+                {
+                    "item": "Blueprint'/Game/PrimalEarth/CoreBlueprints/Items/Armor/Saddles/PrimalItemArmor_ParacerSaddle_Platform.PrimalItemArmor_ParacerSaddle_Platform'",
+                    "quantity": 1,
+                    "quality": 10
+                },
+                {
+                    "resource": "Blueprint'/Game/PrimalEarth/CoreBlueprints/Items/Armor/Saddles/PrimalItemArmor_RhynioSaddle.PrimalItemArmor_RhynioSaddle'",
+                    "quantity": 1,
+                    "quality": 10
+                },
+                {
+                    "resource": "Blueprint'/Game/ScorchedEarth/Dinos/RockGolem/PrimalItemArmor_RockGolemSaddle.PrimalItemArmor_RockGolemSaddle'",
+                    "quantity": 1,
+                    "quality": 10
+                },
+                {
+                    "resource": "Blueprint'/Game/Extinction/CoreBlueprints/Items/Saddle/PrimalItemArmor_OwlSaddle.PrimalItemArmor_OwlSaddle'",
+                    "quantity": 1,
+                    "quality": 10
+                },
+                {
+                    "resource": "Blueprint'/Game/PrimalEarth/CoreBlueprints/Items/Armor/Saddles/PrimalItemArmor_StegoSaddle.PrimalItemArmor_StegoSaddle'",
+                    "quantity": 1,
+                    "quality": 10
+                },
+                {
+                    "item": "Blueprint'/Game/PrimalEarth/CoreBlueprints/Items/Armor/Saddles/PrimalItemArmor_TherizinosaurusSaddle.PrimalItemArmor_TherizinosaurusSaddle'",
+                    "quantity": 1,
+                    "quality": 10
+                },
+                {
+                    "item": "Blueprint'/Game/PrimalEarth/CoreBlueprints/Items/Armor/Saddles/PrimalItemArmor_ThylacoSaddle.PrimalItemArmor_ThylacoSaddle'",
+                    "quantity": 1,
+                    "quality": 10
+                },
+                {
+                    "resource": "Blueprint'/Game/PrimalEarth/CoreBlueprints/Items/Armor/Saddles/PrimalItemArmor_RexSaddle.PrimalItemArmor_RexSaddle'",
+                    "quantity": 1,
+                    "quality": 10
+                },
+                {
+                    "resource": "Blueprint'/Game/PrimalEarth/CoreBlueprints/Items/Armor/Saddles/PrimalItemArmor_TrikeSaddle.PrimalItemArmor_TrikeSaddle'",
+                    "quantity": 1,
+                    "quality": 10
+                },
+                {
+                    "resource": "Blueprint'/Game/PrimalEarth/CoreBlueprints/Items/Armor/Saddles/PrimalItemArmor_TusoSaddle.PrimalItemArmor_TusoSaddle'",
+                    "quantity": 1,
+                    "quality": 10
+                },
+                {
+                    "item": "Blueprint'/Game/Extinction/CoreBlueprints/Items/Saddle/PrimalItemArmor_SpindlesSaddle.PrimalItemArmor_SpindlesSaddle'",
+                    "quantity": 1,
+                    "quality": 10
+                },
+                {
+                    "item": "Blueprint'/Game/PrimalEarth/CoreBlueprints/Items/Armor/Saddles/PrimalItemArmor_YutySaddle.PrimalItemArmor_YutySaddle'",
+                    "quantity": 1,
+                    "quality": 10
+                },
+                {
+                    "resource": "Blueprint'/Game/PrimalEarth/CoreBlueprints/Resources/PrimalItemResource_BlackPearl.PrimalItemResource_BlackPearl'",
+                    "quantity": 3000
+                },
+                {
+                    "resource": "Blueprint'/Game/PrimalEarth/CoreBlueprints/Resources/PrimalItemResource_ChitinPaste.PrimalItemResource_ChitinPaste'",
+                    "quantity": 10000
+                },
+                {
+                    "resource": "Blueprint'/Game/PrimalEarth/CoreBlueprints/Resources/PrimalItemResource_Electronics.PrimalItemResource_Electronics'",
+                    "quantity": 10000
+                },
+                {
+                    "item": "Blueprint'/Game/PrimalEarth/CoreBlueprints/Resources/PrimalItemResource_Element.PrimalItemResource_Element'",
+                    "quantity": 2500
+                },
+                {
+                    "item": "Blueprint'/Game/PrimalEarth/CoreBlueprints/Resources/PrimalItemResource_ElementShard.PrimalItemResource_ElementShard'",
+                    "quantity": 20000
+                },
+                {
+                    "resource": "Blueprint'/Game/PrimalEarth/CoreBlueprints/Resources/PrimalItemResource_Polymer.PrimalItemResource_Polymer'",
+                    "quantity": 10000
+                },
+                {
+                    "resource": "Blueprint'/Game/PrimalEarth/CoreBlueprints/Resources/PrimalItemResource_Silicon.PrimalItemResource_Silicon'",
+                    "quantity": 10000
+                },
+                {
+                    "resource": "Blueprint'/Game/PrimalEarth/CoreBlueprints/Items/Armor/TEK/PrimalItemArmor_TekBoots.PrimalItemArmor_TekBoots'",
+                    "quantity": 1,
+                    "quality": 10
+                },
+                {
+                    "resource": "Blueprint'/Game/PrimalEarth/CoreBlueprints/Items/Armor/TEK/PrimalItemArmor_TekShirt.PrimalItemArmor_TekShirt'",
+                    "quantity": 1,
+                    "quality": 10
+                },
+                {
+                    "resource": "Blueprint'/Game/PrimalEarth/CoreBlueprints/Items/Armor/TEK/PrimalItemArmor_TekGloves.PrimalItemArmor_TekGloves'",
+                    "quantity": 1,
+                    "quality": 10
+                },
+                {
+                    "item": "Blueprint'/Game/PrimalEarth/CoreBlueprints/Items/Armor/TEK/PrimalItemArmor_TekHelmet.PrimalItemArmor_TekHelmet'",
+                    "quantity": 1,
+                    "quality": 10
+                },
+                {
+                    "item": "Blueprint'/Game/PrimalEarth/CoreBlueprints/Items/Armor/TEK/PrimalItemArmor_TekPants.PrimalItemArmor_TekPants'",
+                    "quantity": 1,
+                    "quality": 10
+                },
+                {
+                    "resource": "Blueprint'/Game/PrimalEarth/CoreBlueprints/Items/Armor/Shields/PrimalItemArmor_TransparentRiotShield.PrimalItemArmor_TransparentRiotShield'",
+                    "quantity": 1,
+                    "quality": 10
+                },
+                {
+                    "resource": "Blueprint'/Game/PrimalEarth/CoreBlueprints/Items/Armor/Saddles/PrimalItemArmor_MegalodonSaddle_Tek.PrimalItemArmor_MegalodonSaddle_Tek'",
+                    "quantity": 1,
+                    "quality": 10
+                },
+                {
+                    "resource": "Blueprint'/Game/PrimalEarth/CoreBlueprints/Items/Armor/Saddles/PrimalItemArmor_MosaSaddle_Tek.PrimalItemArmor_MosaSaddle_Tek'",
+                    "quantity": 1,
+                    "quality": 10
+                },
+                {
+                    "item": "Blueprint'/Game/PrimalEarth/CoreBlueprints/Items/Armor/Saddles/PrimalItemArmor_RexSaddle_Tek.PrimalItemArmor_RexSaddle_Tek'",
+                    "quantity": 1,
+                    "quality": 10
+                },
+                {
+                    "item": "Blueprint'/Game/Aberration/Dinos/RockDrake/PrimalItemArmor_RockDrakeSaddle_Tek.PrimalItemArmor_RockDrakeSaddle_Tek'",
+                    "quantity": 1,
+                    "quality": 10
+                },
+                {
+                    "resource": "Blueprint'/Game/PrimalEarth/CoreBlueprints/Items/Armor/Saddles/PrimalItemArmor_Tapejara_Tek.PrimalItemArmor_Tapejara_Tek'",
+                    "quantity": 1,
+                    "quality": 10
+                },
+                {
+                    "resource": "Blueprint'/Game/PrimalEarth/CoreBlueprints/Weapons/PrimalItem_TekRifle.PrimalItem_TekRifle'",
+                    "quantity": 1,
+                    "quality": 10
+                },
+                {
+                    "item": "Blueprint'/Game/PrimalEarth/CoreBlueprints/Weapons/PrimalItem_WeaponTekSword.PrimalItem_WeaponTekSword'",
+                    "quantity": 1,
+                    "quality": 10
+                }
+            ],
+            "EpicBossGroup": [
+                {
+                    "Boss": "Blueprint'/Game/Aberration/Boss/Rockwell/Rockwell_Character_BP_Hard.Rockwell_Character_BP_Hard'",
+                    "takenDamageX": 1,
+                    "unlockAscension": true,
+                    "unlockEngrams": true
+                },
+                {
+                    "Boss": "Blueprint'/Game/EndGame/Dinos/Endboss/EndBoss_Character_Hard.EndBoss_Character_Hard'",
+                    "takenDamageX": 1,
+                    "unlockAscension": true,
+                    "unlockEngrams": true
+                },
+                {
+                    "Boss": "Blueprint'/Game/ScorchedEarth/Dinos/Manticore/Manticore_Character_BP_Hard.Manticore_Character_BP_Hard''",
+                    "takenDamageX": 1,
+                    "unlockAscension": true,
+                    "unlockEngrams": true
+                },
+                {
+                    "Boss": "Blueprint'/Game/Extinction/Dinos/KingKaiju/KingKaiju_Character_BP_Alpha.KingKaiju_Character_BP_Alpha'",
+                    "takenDamageX": 1,
+                    "unlockAscension": true,
+                    "unlockEngrams": true
+                }
+            ],
+            "HardGroup2": [
+                {
+                    "Boss": "Blueprint'/Game/PrimalEarth/Dinos/Spider-Large/SpiderL_Character_BP_Hard.SpiderL_Character_BP_Hard'",
+                    "takenDamageX": 1,
+                    "unlockAscension": true,
+                    "unlockEngrams": true
+                },
+                {
+                    "Boss": "'",
+                    "takenDamageX": 1,
+                    "unlockAscension": true,
+                    "unlockEngrams": true
+                },
+                {
+                    "Boss": "Blueprint'/Game/PrimalEarth/Dinos/Dragon/Dragon_Character_BP_Boss_Hard.Dragon_Character_BP_Boss_Hard'",
+                    "takenDamageX": 1,
+                    "unlockAscension": true,
+                    "unlockEngrams": true
+                },
+                {
+                    "Boss": "Blueprint'/Game/PrimalEarth/Dinos/Gorilla/Gorilla_Character_BP_Hard.Gorilla_Character_BP_Hard''",
+                    "takenDamageX": 1,
+                    "unlockAscension": true,
+                    "unlockEngrams": true
+                },
+                {
+                    "Boss": "Blueprint'/Game/Extinction/Dinos/IceKaiju/IceKaiju_Character_BP.IceKaiju_Character_BP'",
+                    "takenDamageX": 1,
+                    "unlockAscension": true,
+                    "unlockEngrams": true
+                },
+                {
+                    "Boss": "Blueprint'/Game/Extinction/Dinos/ForestKaiju/ForestKaiju_Character_BP.ForestKaiju_Character_BP'",
+                    "takenDamageX": 1,
+                    "unlockAscension": true,
+                    "unlockEngrams": true
+                },
+                {
+                    "Boss": "Blueprint'/Game/Extinction/Dinos/DesertKaiju/DesertKaiju_Character_BP.DesertKaiju_Character_BP'",
+                    "takenDamageX": 1,
+                    "unlockAscension": true,
+                    "unlockEngrams": true
+                }
+            ],
+            "DinoGroup1": [
+                {
+                    "dino": "Blueprint'/Game/PrimalEarth/Dinos/Giganotosaurus/Gigant_Character_BP.Gigant_Character_BP'",
+                    "level": 250,
+                    "setStatPoints": {
+                        "enabled": true,
+                        "health": "30-40",
+                        "stamina": "50-65",
+                        "oxygen": "0",
+                        "food": "10-20",
+                        "weight": "60-80",
+                        "damage": "30-40"
+                    }
+                },
+                {
+                    "dino": "Blueprint'/Game/PrimalEarth/Dinos/Carcharodontosaurus/Carcha_Character_BP.Carcha_Character_BP'",
+                    "level": 250,
+                    "setStatPoints": {
+                        "enabled": true,
+                        "health": "20-30",
+                        "stamina": "30-40",
+                        "oxygen": "0",
+                        "food": "15-25",
+                        "weight": "35-45",
+                        "damage": "25-35"
+                    }
+                },
+                {
+                    "dino": "Blueprint'/Game/PrimalEarth/Dinos/Turtle/Turtle_Character_BP.Turtle_Character_BP'",
+                    "level": 250,
+                    "setStatPoints": {
+                        "enabled": true,
+                        "health": "40-65",
+                        "stamina": "35-50",
+                        "oxygen": "0",
+                        "food": "15-25",
+                        "weight": "35-50",
+                        "damage": "40-60"
+                    }
+                },
+                {
+                    "dino": "Blueprint'/Game/PrimalEarth/Dinos/Daeodon/Daeodon_Character_BP.Daeodon_Character_BP'",
+                    "level": 250,
+                    "setStatPoints": {
+                        "enabled": true,
+                        "health": "40-65",
+                        "stamina": "35-50",
+                        "oxygen": "0",
+                        "food": "40-60",
+                        "weight": "35-50",
+                        "damage": "40-60"
+                    }
+                },
+                {
+                    "dino": "Blueprint'/Game/ASA/Dinos/Deinosuchus/Deinosuchusasa_Character_BP.Deinosuchusasa_Character_BP''",
+                    "level": 250,
+                    "setStatPoints": {
+                        "enabled": true,
+                        "health": "40-65",
+                        "stamina": "35-50",
+                        "oxygen": "0",
+                        "food": "15-25",
+                        "weight": "35-50",
+                        "damage": "40-60"
+                    }
+                },
+                {
+                    "dino": "Blueprint'/Game/PrimalEarth/Dinos/Direbear/Direbear_Character_BP.Direbear_Character_BP'",
+                    "level": 250,
+                    "setStatPoints": {
+                        "enabled": true,
+                        "health": "40-65",
+                        "stamina": "35-50",
+                        "oxygen": "0",
+                        "food": "15-25",
+                        "weight": "35-50",
+                        "damage": "40-60"
+                    }
+                },
+                {
+                    "dino": "Blueprint'/Game/PrimalEarth/Dinos/Mammoth/Mammoth_Character_BP.Mammoth_Character_BP''",
+                    "level": 250,
+                    "setStatPoints": {
+                        "enabled": true,
+                        "health": "40-65",
+                        "stamina": "35-50",
+                        "oxygen": "0",
+                        "food": "15-25",
+                        "weight": "35-50",
+                        "damage": "40-60"
+                    }
+                },
+                {
+                    "dino": "Blueprint'/Game/PrimalEarth/Dinos/Megatherium/Megatherium_Character_BP.Megatherium_Character_BP'",
+                    "level": 250,
+                    "setStatPoints": {
+                        "enabled": true,
+                        "health": "40-65",
+                        "stamina": "35-50",
+                        "oxygen": "0",
+                        "food": "15-25",
+                        "weight": "35-50",
+                        "damage": "40-60"
+                    }
+                },
+                {
+                    "dino": "Blueprint'/Game/PrimalEarth/Dinos/Paraceratherium/Paracer_Character_BP.Paracer_Character_BP'",
+                    "level": 250,
+                    "setStatPoints": {
+                        "enabled": true,
+                        "health": "40-65",
+                        "stamina": "35-50",
+                        "oxygen": "0",
+                        "food": "15-25",
+                        "weight": "35-50",
+                        "damage": "40-60"
+                    }
+                },
+                {
+                    "dino": "Blueprint'/Game/PrimalEarth/Dinos/Ptero/Ptero_Character_BP.Ptero_Character_BP'",
+                    "level": 250,
+                    "setStatPoints": {
+                        "enabled": true,
+                        "health": "40-65",
+                        "stamina": "35-50",
+                        "oxygen": "0",
+                        "food": "15-25",
+                        "weight": "35-50",
+                        "damage": "40-60"
+                    }
+                },
+                {
+                    "dino": "Blueprint'/Game/PrimalEarth/Dinos/Quetzalcoatlus/Quetz_Character_BP.Quetz_Character_BP'",
+                    "level": 250,
+                    "setStatPoints": {
+                        "enabled": true,
+                        "health": "40-65",
+                        "stamina": "35-50",
+                        "oxygen": "0",
+                        "food": "15-25",
+                        "weight": "35-50",
+                        "damage": "40-60"
+                    }
+                },
+                {
+                    "dino": "Blueprint'/Game/PrimalEarth/Dinos/Rex/Rex_Character_BP.Rex_Character_BP'",
+                    "level": 250,
+                    "setStatPoints": {
+                        "enabled": true,
+                        "health": "40-65",
+                        "stamina": "35-50",
+                        "oxygen": "0",
+                        "food": "15-25",
+                        "weight": "35-50",
+                        "damage": "40-60"
+                    }
+                },
+                {
+                    "dino": "Blueprint'/Game/PrimalEarth/Dinos/Rhyniognatha/Rhynio_Character_BP.Rhynio_Character_BP'",
+                    "level": 250,
+                    "setStatPoints": {
+                        "enabled": true,
+                        "health": "40-65",
+                        "stamina": "35-50",
+                        "oxygen": "0",
+                        "food": "15-25",
+                        "weight": "35-50",
+                        "damage": "40-60"
+                    }
+                },
+                {
+                    "dino": "Blueprint'/Game/PrimalEarth/Dinos/Stego/Stego_Character_BP.Stego_Character_BP'",
+                    "level": 250,
+                    "setStatPoints": {
+                        "enabled": true,
+                        "health": "40-65",
+                        "stamina": "35-50",
+                        "oxygen": "0",
+                        "food": "15-25",
+                        "weight": "35-50",
+                        "damage": "40-60"
+                    }
+                },
+                {
+                    "dino": "Blueprint'/Game/PrimalEarth/Dinos/Tapejara/Tapejara_Character_BP.Tapejara_Character_BP'",
+                    "level": 250,
+                    "setStatPoints": {
+                        "enabled": true,
+                        "health": "40-65",
+                        "stamina": "35-50",
+                        "oxygen": "0",
+                        "food": "15-25",
+                        "weight": "35-50",
+                        "damage": "40-60"
+                    }
+                },
+                {
+                    "dino": "Blueprint'/Game/PrimalEarth/Dinos/Stego/BionicStego_Character_BP.BionicStego_Character_BP'",
+                    "level": 250,
+                    "setStatPoints": {
+                        "enabled": true,
+                        "health": "40-65",
+                        "stamina": "35-50",
+                        "oxygen": "0",
+                        "food": "15-25",
+                        "weight": "35-50",
+                        "damage": "40-60"
+                    }
+                },
+                {
+                    "dino": "Blueprint'/Game/PrimalEarth/Dinos/Therizinosaurus/Therizino_Character_BP.Therizino_Character_BP'",
+                    "level": 250,
+                    "setStatPoints": {
+                        "enabled": true,
+                        "health": "40-65",
+                        "stamina": "35-50",
+                        "oxygen": "0",
+                        "food": "15-25",
+                        "weight": "35-50",
+                        "damage": "40-60"
+                    }
+                },
+                {
+                    "dino": "Blueprint'/Game/PrimalEarth/Dinos/Thylacoleo/Thylacoleo_Character_BP.Thylacoleo_Character_BP'",
+                    "level": 250,
+                    "setStatPoints": {
+                        "enabled": true,
+                        "health": "40-65",
+                        "stamina": "35-50",
+                        "oxygen": "0",
+                        "food": "15-25",
+                        "weight": "35-50",
+                        "damage": "40-60"
+                    }
+                },
+                {
+                    "dino": "Blueprint'/Game/PrimalEarth/Dinos/Trike/Trike_Character_BP.Trike_Character_BP'",
+                    "level": 250,
+                    "setStatPoints": {
+                        "enabled": true,
+                        "health": "40-65",
+                        "stamina": "35-50",
+                        "oxygen": "0",
+                        "food": "15-25",
+                        "weight": "35-50",
+                        "damage": "40-60"
+                    }
+                },
+                {
+                    "dino": "Blueprint'/Game/PrimalEarth/Dinos/WoollyRhino/Rhino_Character_BP.Rhino_Character_BP'",
+                    "level": 250,
+                    "setStatPoints": {
+                        "enabled": true,
+                        "health": "40-65",
+                        "stamina": "35-50",
+                        "oxygen": "0",
+                        "food": "15-25",
+                        "weight": "35-50",
+                        "damage": "40-60"
+                    }
+                },
+                {
+                    "dino": "Blueprint'/Game/PrimalEarth/Dinos/Yutyrannus/Yutyrannus_Character_BP.Yutyrannus_Character_BP'",
+                    "level": 250,
+                    "setStatPoints": {
+                        "enabled": true,
+                        "health": "40-65",
+                        "stamina": "35-50",
+                        "oxygen": "0",
+                        "food": "15-25",
+                        "weight": "35-50",
+                        "damage": "40-60"
+                    }
+                },
+                {
+                    "dino": "Blueprint'/Game/ASA/Dinos/Fasolasuchus/Fasola_Character_BP.Fasola_Character_BP'",
+                    "level": 250,
+                    "setStatPoints": {
+                        "enabled": true,
+                        "health": "40-65",
+                        "stamina": "35-50",
+                        "oxygen": "0",
+                        "food": "15-25",
+                        "weight": "35-50",
+                        "damage": "40-60"
+                    }
+                },
+                {
+                    "dino": "Blueprint'/Game/ScorchedEarth/Dinos/RockGolem/RockGolem_Character_BP.RockGolem_Character_BP'",
+                    "level": 250,
+                    "setStatPoints": {
+                        "enabled": true,
+                        "health": "40-65",
+                        "stamina": "35-50",
+                        "oxygen": "0",
+                        "food": "15-25",
+                        "weight": "35-50",
+                        "damage": "40-60"
+                    }
+                },
+                {
+                    "dino": "Blueprint'/Game/ASA/Dinos/Bison/Bison_Character_BP.Bison_Character_BP'",
+                    "level": 250,
+                    "setStatPoints": {
+                        "enabled": true,
+                        "health": "40-65",
+                        "stamina": "35-50",
+                        "oxygen": "0",
+                        "food": "15-25",
+                        "weight": "35-50",
+                        "damage": "40-60"
+                    }
+                },
+                {
+                    "dino": "Blueprint'/Game/PrimalEarth/Dinos/Griffin/Griffin_Character_BP.Griffin_Character_BP'",
+                    "level": 250,
+                    "setStatPoints": {
+                        "enabled": true,
+                        "health": "40-65",
+                        "stamina": "35-50",
+                        "oxygen": "0",
+                        "food": "15-25",
+                        "weight": "35-50",
+                        "damage": "40-60"
+                    }
+                },
+                {
+                    "dino": "Blueprint'/Game/Aberration/Dinos/Basilisk/Basilisk_Character_BP.Basilisk_Character_BP'",
+                    "level": 250,
+                    "setStatPoints": {
+                        "enabled": true,
+                        "health": "40-65",
+                        "stamina": "35-50",
+                        "oxygen": "0",
+                        "food": "15-25",
+                        "weight": "35-50",
+                        "damage": "40-60"
+                    }
+                },
+                {
+                    "dino": "Blueprint'/Game/Aberration/Dinos/Crab/Crab_Character_BP.Crab_Character_BP'",
+                    "level": 250,
+                    "setStatPoints": {
+                        "enabled": true,
+                        "health": "40-65",
+                        "stamina": "35-50",
+                        "oxygen": "0",
+                        "food": "15-25",
+                        "weight": "35-50",
+                        "damage": "40-60"
+                    }
+                },
+                {
+                    "dino": "Blueprint'/Game/Packs/Wasteland/Dinos/Doggo/Doggo_Character_BP.Doggo_Character_BP'",
+                    "level": 250,
+                    "setStatPoints": {
+                        "enabled": true,
+                        "health": "40-65",
+                        "stamina": "35-50",
+                        "oxygen": "0",
+                        "food": "15-25",
+                        "weight": "35-50",
+                        "damage": "40-60"
+                    }
+                },
+                {
+                    "dino": "Blueprint'/Game/Extinction/Dinos/IceJumper/IceJumper_Character_BP.IceJumper_Character_BP'",
+                    "level": 250,
+                    "setStatPoints": {
+                        "enabled": true,
+                        "health": "40-65",
+                        "stamina": "35-50",
+                        "oxygen": "0",
+                        "food": "15-25",
+                        "weight": "35-50",
+                        "damage": "40-60"
+                    }
+                },
+                {
+                    "dino": "Blueprint'/Game/Extinction/Dinos/Owl/Owl_Character_BP.Owl_Character_BP'",
+                    "level": 250,
+                    "setStatPoints": {
+                        "enabled": true,
+                        "health": "40-65",
+                        "stamina": "35-50",
+                        "oxygen": "0",
+                        "food": "15-25",
+                        "weight": "35-50",
+                        "damage": "40-60"
+                    }
+                },
+                {
+                    "dino": "Blueprint'/Game/Extinction/Dinos/Spindles/Spindles_Character_BP.Spindles_Character_BP'",
+                    "level": 250,
+                    "setStatPoints": {
+                        "enabled": true,
+                        "health": "40-65",
+                        "stamina": "35-50",
+                        "oxygen": "0",
+                        "food": "15-25",
+                        "weight": "35-50",
+                        "damage": "40-60"
+                    }
+                },
+                {
+                    "dino": "Blueprint'/Game/ASA/Dinos/YiLing/YiLing_Character_BP.YiLing_Character_BP'",
+                    "level": 250,
+                    "setStatPoints": {
+                        "enabled": true,
+                        "health": "40-65",
+                        "stamina": "35-50",
+                        "oxygen": "0",
+                        "food": "15-25",
+                        "weight": "35-50",
+                        "damage": "40-60"
+                    }
+                }
+            ]
+        }
+    },
+    "dropEvents": [
+        {
+            "name": "Decent Drop",
+            "cooldown": 20,
+            "useOnMaps": "ALL",
+            "discordRolePing": "@everyone",
+            "displayName": "Onslaught Decent Drop",
+            "despawnTimeAfterLanding": 1800,
+            "group": "ItemGroup1",
+            "landingTimeInSeconds": "60",
+            "dropColorInRGB": "255,0,0",
+            "spawnLocation": {
+                "UseRandomSpawnLocation": true,
+                "specificCoord": ""
+            },
+            "structureCheck": {
+                "enabled": true,
+                "action": "dontSpawn"
+            },
+            "destroyToLoot": {
+                "enabled": true,
+                "dropHealth": 50000
+            },
+            "SpawnNotification": {
+                "sendToDiscord": true,
+                "discordDescription": "Decent items dropping ({cords})",
+                "smallImg": "https://powerfromhell.com/site/images/pfh/site/onslaught-mainlogo_optimized.png",
+                "largeImg": "https://i.ibb.co/zT9wJG20/2025-06-28-194910699.png",
+                "sendIngame": true,
+                "ingameText": "Decent drop incoming({cords})",
+                "ingameNotifyIconBp": "/Script/Engine.Texture2D'/Game/PrimalEarth/WeaponMachinedSniper/HUD_MachinedSniper_Colorize_d.HUD_MachinedSniper_Colorize_d"
+            },
+            "landNotification": {
+                "sendToDiscord": true,
+                "discordDescription": "Decent drop has landed at ({cords)}",
+                "smallImg": "https://powerfromhell.com/site/images/pfh/site/onslaught-mainlogo_optimized.png",
+                "largeImg": "https://i.ibb.co/zT9wJG20/2025-06-28-194910699.png",
+                "sendIngame": true,
+                "ingameText": "Decent drop has spawned ({cords})",
+                "ingameNotifyIconBp": ""
+            },
+            "destroyNotification": {
+                "sendToDiscord": true,
+                "discordDescription": "Decent drop has been destroyed ({cords)}",
+                "smallImg": "https://powerfromhell.com/site/images/pfh/site/onslaught-mainlogo_optimized.png",
+                "largeImg": "https://i.ibb.co/zT9wJG20/2025-06-28-194910699.png",
+                "sendIngame": true,
+                "ingameText": "Decent drop destroyed ({cords)}",
+                "ingameNotifyIconBp": ""
+            }
+        },
+        {
+            "name": "Epic Drop",
+            "cooldown": 60,
+            "useOnMaps": "ALL",
+            "discordRolePing": "@everyone",
+            "displayName": "Onslaught Epic Drop",
+            "despawnTimeAfterLanding": 1800,
+            "group": "itemGroup2",
+            "landingTimeInSeconds": "60",
+            "dropColorInRGB": "255,0,0",
+            "spawnLocation": {
+                "UseRandomSpawnLocation": true,
+                "specificCoord": ""
+            },
+            "structureCheck": {
+                "enabled": true,
+                "action": "dontSpawn"
+            },
+            "destroyToLoot": {
+                "enabled": true,
+                "dropHealth": 100000
+            },
+            "SpawnNotification": {
+                "sendToDiscord": true,
+                "discordDescription": "Epic items dropping ({cords})",
+                "smallImg": "https://powerfromhell.com/site/images/pfh/site/onslaught-mainlogo_optimized.png",
+                "largeImg": "https://i.ibb.co/zT9wJG20/2025-06-28-194910699.png",
+                "sendIngame": true,
+                "ingameText": "Epic drop incoming ({cords)}",
+                "ingameNotifyIconBp": "/Script/Engine.Texture2D'/Game/PrimalEarth/WeaponMachinedSniper/HUD_MachinedSniper_Colorize_d.HUD_MachinedSniper_Colorize_d"
+            },
+            "landNotification": {
+                "sendToDiscord": true,
+                "discordDescription": "Epic drop has landed at ({cords)}",
+                "smallImg": "https://powerfromhell.com/site/images/pfh/site/onslaught-mainlogo_optimized.png",
+                "largeImg": "https://i.ibb.co/zT9wJG20/2025-06-28-194910699.png",
+                "sendIngame": true,
+                "ingameText": "Epic drop has spawned ({cords})",
+                "ingameNotifyIconBp": ""
+            },
+            "destroyNotification": {
+                "sendToDiscord": true,
+                "discordDescription": "Epic drop has been destroyed ({cords)}",
+                "smallImg": "https://powerfromhell.com/site/images/pfh/site/onslaught-mainlogo_optimized.png",
+                "largeImg": "https://i.ibb.co/zT9wJG20/2025-06-28-194910699.png",
+                "sendIngame": true,
+                "ingameText": "Epic drop destroyed ({cords)}",
+                "ingameNotifyIconBp": ""
+            }
+        }
+    ],
+    "dinoEvents": [
+        {
+            "name": "Rare Onslaught Dino",
+            "cooldown": 30,
+            "useOnMaps": "all",
+            "discordRolePing": "@everyone",
+            "group": "DinoGroup1",
+            "displayName": "Rare Onslaught Dino",
+            "addEffects": true,
+            "invincibilityAfterSpawn": {
+                "enabled": true,
+                "duration": 30
+            },
+            "killIfNotTamed": {
+                "enabled": true,
+                "timeout": 3600
+            },
+            "spawnLocation": {
+                "UseRandomSpawnLocation": true,
+                "isWaterDino": false,
+                "structureCheckAction": "dont spawn",
+                "specificCoord": ""
+            },
+            "SpawnNotification": {
+                "sendToDiscord": true,
+                "discordDescription": "Rare onslaught Dino ({cords)}",
+                "sendIngame": true,
+                "smallImg": "https://powerfromhell.com/site/images/pfh/site/onslaught-mainlogo_optimized.png",
+                "largeImg": "https://i.ibb.co/vvKCrR0w/2025-06-27-132059734.png",
+                "ingameText": "Rare Onslaught dino Spawn ({cords})",
+                "ingameNotifyIconBp": ""
+            }
+        }
+    ],
+    "bossEvents": [
+        {
+            "name": "EpicBossBattle",
+            "cooldown": 60,
+            "useOnMaps": "all",
+            "discordRolePing": "@everyone",
+            "group": "EpicBossGroup",
+            "displayName": "Onslaught boss",
+            "BossInventory": {
+                "enabled": true,
+                "Group": "itemgroup2"
+            },
+            "killIfNotKilled": {
+                "enabled": true,
+                "timeout": 3600,
+                "destryInventory": true
+            },
+            "spawnLocation": {
+                "useRandom": true,
+                "structureCheckAction": "dontSpawn",
+                "specificCoord": ""
+            },
+            "SpawnNotification": {
+                "sendToDiscord": true,
+                "discordDescription": "Epic onslaught boss ({cords})",
+                "smallImg": "https://powerfromhell.com/site/images/pfh/site/onslaught-mainlogo_optimized.png",
+                "largeImg": "https://i.ibb.co/whxbtwDK/2025-06-28-195000039.png",
+                "sendIngame": true,
+                "ingameText": "Epic onslaught boss ({cords})",
+                "ingameNotifyIconBp": ""
+            }
+        },
+        {
+            "name": "HardBossBattle",
+            "cooldown": 60,
+            "useOnMaps": "all",
+            "discordRolePing": "@everyone",
+            "group": "HardGroup2",
+            "displayName": "Onslaught Hard boss",
+            "BossInventory": {
+                "enabled": true,
+                "Group": "itemgroup2"
+            },
+            "killIfNotKilled": {
+                "enabled": true,
+                "timeout": 3600,
+                "destryInventory": true
+            },
+            "spawnLocation": {
+                "useRandom": true,
+                "structureCheckAction": "dontSpawn",
+                "specificCoord": ""
+            },
+            "SpawnNotification": {
+                "sendToDiscord": true,
+                "discordDescription": "Hard onslaught boss ({cords})",
+                "smallImg": "https://powerfromhell.com/site/images/pfh/site/onslaught-mainlogo_optimized.png",
+                "largeImg": "https://i.ibb.co/whxbtwDK/2025-06-28-195000039.png",
+                "sendIngame": true,
+                "ingameText": "Hard onslaught boss ({cords})",
+                "ingameNotifyIconBp": ""
+            }
+        }
+    ],
+    "CaptureTheTeleport": [
+        {
+            "name": "CaptureTeleportEvent",
+            "displayName": "Onslaughts Capture The Teleporter",
+            "useOnMaps": "Ragnarok",
+            "autoStartOnWipe": true,
+            "delayToStartOnWipe": 3600,
+            "TpLocation": "439458 134799 -13328 6.46 -22.04",
+            "destroyAllNearbyStructuresOnCapture": {
+                "enabled": true,
+                "radius": 200
+            },
+            "pointsSystem": {
+                "enabled": true,
+                "leaderboardPoints": 55,
+                "cooldown": 1,
+                "onAwardCommands": "{tribeId},cheat addpointstotribe {tribeId}"
+            },
+            "spamSettings": {
+                "spamNearTeleport": true,
+                "spamRadius": 200,
+                "spamAmount": 200,
+                "spamImmuneToDamage": true,
+                "modifyDamageInTeleportRange": false,
+                "damageMultiplierInTeleportRange": 5,
+                "damageModificationRadius": 200
+            }
+        }
+    ],
+    "RaidEvent": [
+        {
+            "name": "BaseRaidChallenge",
+            "cooldown": 0,
+            "useOnMaps": "all",
+            "discordRolePing": "@everyone",
+            "group": "",
+            "structureCheckAction": "dontspawn",
+            "useAsLootStorage": "",
+            "baseResources": {
+                "ammoInTekTurrets": 5400,
+                "ammoInHeavyTurrets": 11500,
+                "ammoInAutoTurrets": 0,
+                "elementInTekGen": 1000,
+                "gasolineInGen": 0
+            },
+            "SpawnNotification": {
+                "sendToDiscord": true,
+                "discordDescription": "raid base event [{cords]}",
+                "smallImg": "",
+                "largeImg": "",
+                "sendIngame": true,
+                "ingameText": "raid base event [{cords]}",
+                "ingameNotifyIconBp": ""
+            }
+        }
+    ]
+}
